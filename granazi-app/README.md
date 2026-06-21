@@ -125,3 +125,9 @@ No cloud dependency is required for the current implementation.
 2. Wire orchestrator idle checks to real focused-field text events.
 3. Add overlay window creation/positioning and apply/dismiss actions.
 4. Add integration tests for orchestrator event flow.
+
+---
+
+**Author:** Anas Semesmieh  
+Engineering Manager · Solutions Architect · Homelab Enthusiast  
+🌐 [anas.semesmieh.com](https://anas.semesmieh.com) · 💼 [LinkedIn](https://www.linkedin.com/in/anassemesmieh/) · 🐙 [GitHub](https://github.com/AnasSemesmieh)
