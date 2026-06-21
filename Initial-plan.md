@@ -53,3 +53,9 @@ We must build this project incrementally. Do not generate the entire codebase at
 1. Acknowledge this hybrid Tauri + Rust architecture.
 2. Generate the complete `src-tauri/Cargo.toml` configuration, including target-specific dependency branching blocks.
 3. Write the base code for **Step 1** (The main Tauri application loop in `src-tauri/src/main.rs` with the system tray configuration and the basic global hotkey plugin wiring) and pause execution so we can verify the workspace compiles properly.
+
+---
+
+**Author:** Anas Semesmieh  
+Engineering Manager · Solutions Architect · Homelab Enthusiast  
+🌐 [anas.semesmieh.com](https://anas.semesmieh.com) · 💼 [LinkedIn](https://www.linkedin.com/in/anassemesmieh/) · 🐙 [GitHub](https://github.com/AnasSemesmieh)

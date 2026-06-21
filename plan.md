@@ -288,3 +288,9 @@ src/
 1. **Electron app support**: Apps like VS Code, Slack, Discord use Electron which has partial accessibility support. UIAutomation can sometimes read from them, but write-back is unreliable. May need app-specific handling or explicit "unsupported" list.
 2. **Incremental checking**: For large documents, only re-checking the changed paragraph (detect diff from last poll) would significantly reduce Ollama load. Worth adding in Phase 6 polish.
 3. **Multiple text fields**: If user has multiple text fields visible (e.g., form with name + email + bio), only the focused one is monitored. Consider: should we cache results per field and re-show overlay on re-focus?
+
+---
+
+**Author:** Anas Semesmieh  
+Engineering Manager · Solutions Architect · Homelab Enthusiast  
+🌐 [anas.semesmieh.com](https://anas.semesmieh.com) · 💼 [LinkedIn](https://www.linkedin.com/in/anassemesmieh/) · 🐙 [GitHub](https://github.com/AnasSemesmieh)
