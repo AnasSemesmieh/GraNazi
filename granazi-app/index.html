@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GraNazi - Dashboard</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <nav class="sidebar">
+        <div class="nav-header">
+          <h1>GraNazi</h1>
+          <span class="status-badge" id="status-badge">offline</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#" data-tab="dashboard" class="active">Dashboard</a></li>
+          <li><a href="#" data-tab="history">History</a></li>
+          <li><a href="#" data-tab="settings">Settings</a></li>
+        </ul>
+      </nav>
+
+      <main class="content">
+        <!-- Dashboard Tab -->
+        <section id="tab-dashboard" class="tab-content active">
+          <h2>Overview</h2>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-value" id="stat-total">0</span>
+              <span class="stat-label">Total Corrections</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" id="stat-accepted">0</span>
+              <span class="stat-label">Accepted</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" id="stat-rate">0%</span>
+              <span class="stat-label">Acceptance Rate</span>
+            </div>
+          </div>
+
+          <!-- Try It Section -->
+          <div class="try-it-section">
+            <h3>Try It</h3>
+            <p class="try-it-desc">Paste or type text below to test grammar checking:</p>
+            <textarea id="try-it-input" rows="4" placeholder="Type something with errors, e.g.: I has went to the store yesterday and buyed some foods."></textarea>
+            <button type="button" id="try-it-btn" class="btn-primary">Check Text</button>
+            <div id="try-it-results" class="try-it-results"></div>
+          </div>
+
+          <div class="category-breakdown">
+            <h3>Categories</h3>
+            <div class="category-bars">
+              <div class="category-bar">
+                <span class="cat-label">Grammar</span>
+                <div class="bar"><div class="bar-fill grammar" id="bar-grammar"></div></div>
+                <span class="cat-count" id="count-grammar">0</span>
+              </div>
+              <div class="category-bar">
+                <span class="cat-label">Clarity</span>
+                <div class="bar"><div class="bar-fill clarity" id="bar-clarity"></div></div>
+                <span class="cat-count" id="count-clarity">0</span>
+              </div>
+              <div class="category-bar">
+                <span class="cat-label">Tone</span>
+                <div class="bar"><div class="bar-fill tone" id="bar-tone"></div></div>
+                <span class="cat-count" id="count-tone">0</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- History Tab -->
+        <section id="tab-history" class="tab-content">
+          <h2>Correction History</h2>
+          <div class="history-controls">
+            <input type="text" id="history-search" placeholder="Search corrections..." />
+          </div>
+          <div class="history-list" id="history-list">
+            <p class="empty-state">No corrections yet. Start typing in any app!</p>
+          </div>
+        </section>
+
+        <!-- Settings Tab -->
+        <section id="tab-settings" class="tab-content">
+          <h2>Settings</h2>
+          <form id="settings-form">
+            <div class="form-group">
+              <label for="ollama-endpoint">Ollama Endpoint</label>
+              <input type="text" id="ollama-endpoint" value="http://localhost:11434" />
+            </div>
+            <div class="form-group">
+              <label for="model-name">Model</label>
+              <select id="model-name">
+                <option value="phi3:mini">phi3:mini (3.8B)</option>
+              </select>
+              <button type="button" id="refresh-models" class="btn-small">Refresh</button>
+            </div>
+            <div class="form-group">
+              <label for="tone-pref">Tone Preference</label>
+              <select id="tone-pref">
+                <option value="neutral">Neutral</option>
+                <option value="formal">Formal</option>
+                <option value="casual">Casual</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="idle-timeout">Idle Timeout (seconds)</label>
+              <input type="range" id="idle-timeout" min="1" max="5" step="0.5" value="2" />
+              <span id="idle-timeout-value">2s</span>
+            </div>
+            <div class="form-group">
+              <label>
+                <input type="checkbox" id="clipboard-fallback" checked />
+                Enable clipboard fallback
+              </label>
+            </div>
+            <div class="form-group">
+              <label for="ignored-apps">Ignored Apps (comma-separated)</label>
+              <input type="text" id="ignored-apps" placeholder="e.g., chrome, firefox" />
+            </div>
+            <button type="submit" class="btn-primary">Save Settings</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
+          />
+        </a>
+      </div>
+      <p>Click on the Tauri logo to learn more about the framework</p>
+
+      <form class="row" id="greet-form">
+        <input id="greet-input" placeholder="Enter a name..." />
+        <button type="submit">Greet</button>
+      </form>
+      <p id="greet-msg"></p>
+    </main>
+  </body>
+</html>
